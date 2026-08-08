@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Admin | Siddhi</title>
+
+    <link
+        rel="stylesheet"
+        href="admin.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <a
+        href="index.html"
+        class="logo">
+
+        SIDDHI / ADMIN
+
+    </a>
+
+
+    <a
+        href="index.html"
+        class="back-btn">
+
+        VIEW PORTFOLIO ↗
+
+    </a>
+
+</header>
+
+
+<main>
+
+
+    <div class="admin-intro">
+
+        <p>
+            PORTFOLIO CONTROL PANEL
+        </p>
+
+        <h1>
+            Make changes.<br>
+            Save them.<br>
+            Done.
+        </h1>
+
+        <span>
+            Update your portfolio without touching the source code.
+        </span>
+
+    </div>
+
+
+    <!-- PERSONAL INFORMATION -->
+
+    <section>
+
+        <div class="section-title">
+
+            <span>01</span>
+
+            <h2>
+                PERSONAL INFORMATION
+            </h2>
+
+        </div>
+
+
+        <div class="form-grid">
+
+
+            <div>
+
+                <label>
+                    NAME
+                </label>
+
+                <input
+                    type="text"
+                    id="name">
+
+            </div>
+
+
+            <div>
+
+                <label>
+                    INTRO / TAGLINE
+                </label>
+
+                <input
+                    type="text"
+                    id="intro">
+
+            </div>
+
+
+            <div class="full">
+
+                <label>
+                    ABOUT ME
+                </label>
+
+                <textarea
+                    id="about"></textarea>
+
+            </div>
+
+
+            <div>
+
+                <label>
+                    EMAIL
+                </label>
+
+                <input
+                    type="email"
+                    id="email">
+
+            </div>
+
+
+            <div>
+
+                <label>
+                    PHONE
+                </label>
+
+                <input
+                    type="text"
+                    id="phone">
+
+            </div>
+
+
+            <div>
+
+                <label>
+                    GITHUB
+                </label>
+
+                <input
+                    type="text"
+                    id="github">
+
+            </div>
+
+
+            <div>
+
+                <label>
+                    LINKEDIN
+                </label>
+
+                <input
+                    type="text"
+                    id="linkedin">
+
+            </div>
+
+
+        </div>
+
+
+        <button
+            onclick="updatePersonalInfo()">
+
+            SAVE INFORMATION ↗
+
+        </button>
+
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section>
+
+        <div class="section-title">
+
+            <span>02</span>
+
+            <h2>
+                SKILLS
+            </h2>
+
+        </div>
+
+
+        <div class="skill-form">
+
+            <input
+                type="text"
+                id="skillInput"
+                placeholder="Skill name">
+
+
+            <div class="range-area">
+
+                <label>
+                    SKILL LEVEL
+                </label>
+
+                <input
+                    type="range"
+                    id="skillLevel"
+                    min="10"
+                    max="100"
+                    value="50">
+
+            </div>
+
+
+            <button
+                onclick="addSkill()">
+
+                ADD SKILL
+
+            </button>
+
+        </div>
+
+
+        <div id="skillsList"></div>
+
+    </section>
+
+
+    <!-- CURRENTLY LEARNING -->
+
+    <section>
+
+        <div class="section-title">
+
+            <span>03</span>
+
+            <h2>
+                CURRENTLY LEARNING
+            </h2>
+
+        </div>
+
+
+        <div class="add-row">
+
+            <input
+                type="text"
+                id="learningInput"
+                placeholder="e.g. Python">
+
+
+            <button
+                onclick="addLearning()">
+
+                ADD
+
+            </button>
+
+        </div>
+
+
+        <div id="learningList"></div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section>
+
+        <div class="section-title">
+
+            <span>04</span>
+
+            <h2>
+                PROJECTS
+            </h2>
+
+        </div>
+
+
+        <input
+            type="text"
+            id="projectName"
+            placeholder="Project name">
+
+
+        <textarea
+            id="projectDescription"
+            placeholder="Project description"></textarea>
+
+
+        <input
+            type="text"
+            id="projectLink"
+            placeholder="Project / Live website URL">
+
+
+        <button
+            onclick="addProject()">
+
+            ADD PROJECT
+
+        </button>
+
+
+        <div id="projectsList"></div>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+
+    <section>
+
+        <div class="section-title">
+
+            <span>05</span>
+
+            <h2>
+                EDUCATION
+            </h2>
+
+        </div>
+
+
+        <input
+            type="text"
+            id="degree"
+            placeholder="Degree">
+
+
+        <input
+            type="text"
+            id="institution"
+            placeholder="Institution">
+
+
+        <input
+            type="text"
+            id="year"
+            placeholder="Year">
+
+
+        <button
+            onclick="addEducation()">
+
+            ADD EDUCATION
+
+        </button>
+
+
+        <div id="educationList"></div>
+
+    </section>
+
+
+</main>
+
+
+<footer>
+
+    PORTFOLIO ADMIN / 2026
+
+</footer>
+
+
+<script src="admin.js"></script>
+
+
+</body>
+
+</html>
